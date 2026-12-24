@@ -2,9 +2,10 @@
   "name": "angular11-sample-app",
   "version": "0.0.0",
   "scripts": {
+    "postinstall": "node scripts/ci-helper.cjs",
     "ng": "ng",
     "start": "ng serve",
-    "build": "ng build",
+    "build": "node scripts/ci-helper.cjs && ng build",
     "test": "ng test",
     "lint": "ng lint",
     "test:e2e": "jest",
